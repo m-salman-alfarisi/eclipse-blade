@@ -1,0 +1,19 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Local save / runtime files
+*.dat
+*.png
+*.bmp
+*.log
+
+# IDE / OS files
+.vscode/
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini
